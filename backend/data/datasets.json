@@ -1,0 +1,34 @@
+{
+  "datasets": [
+    {
+      "id": "1",
+      "title": "oceanographic data",
+      "dataType": "Oceanographic",
+      "region": "Arabian Sea",
+      "dateRange": "823",
+      "fileName": "6107066f4d9d7afe619c16053c5fa07b",
+      "filePath": "backend\\data\\uploads\\6107066f4d9d7afe619c16053c5fa07b",
+      "uploadedAt": "2025-09-27T13:15:22.262Z"
+    },
+    {
+      "id": "2",
+      "title": "edna",
+      "dataType": "eDNA",
+      "region": "ads",
+      "dateRange": "234",
+      "fileName": "c7856f31fa00c746d15e1d5d37df30ef",
+      "filePath": "backend\\data\\uploads\\c7856f31fa00c746d15e1d5d37df30ef",
+      "uploadedAt": "2025-09-27T13:15:42.614Z"
+    },
+    {
+      "id": "3",
+      "title": "fidheries",
+      "dataType": "Fisheries",
+      "region": "3rfd",
+      "dateRange": "25r",
+      "fileName": "7a93166136056e8cb5d3f306758a33b0",
+      "filePath": "backend\\data\\uploads\\7a93166136056e8cb5d3f306758a33b0",
+      "uploadedAt": "2025-09-27T13:16:00.004Z"
+    }
+  ]
+}

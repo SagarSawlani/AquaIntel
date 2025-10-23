@@ -1,0 +1,269 @@
+{
+  "samples": [
+    {
+      "biosample": "SAMN80987882",
+      "collection_date": "17-01-2023",
+      "lat": 12.613782,
+      "lon": 69.246389,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Thunnus albacares",
+        "Coryphaena hippurus",
+        "Noctiluca scintillans",
+        "Ircinia strobilina"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN15493577",
+      "collection_date": "07-08-2022",
+      "lat": 10.866612,
+      "lon": 69.76516,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Sergia japonica",
+        "Chaetoceros curvisetus",
+        "Dosidicus gigas",
+        "Vampyroteuthis infernalis"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN17800281",
+      "collection_date": "02-12-2022",
+      "lat": 17.030783,
+      "lon": 71.552454,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Sardinella longiceps",
+        "Rastrelliger kanagurta",
+        "Penaeus monodon",
+        "Scylla serrata"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN61169128",
+      "collection_date": "11-02-2023",
+      "lat": 17.443247,
+      "lon": 71.76255,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Sardinella longiceps",
+        "Nemipterus japonicus",
+        "Turbo marmoratus"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN36214001",
+      "collection_date": "20-06-2023",
+      "lat": 18.772412,
+      "lon": 69.745768,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Harpadon nehereus",
+        "Solenocera crassicornis",
+        "Portunus pelagicus",
+        "Cynoscion spp."
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN58455355",
+      "collection_date": "28-06-2023",
+      "lat": 11.572579,
+      "lon": 69.154566,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Carcharhinus melanopterus",
+        "Acanthaster planci",
+        "Amphiprion ocellaris",
+        "Tridacna maxima",
+        "Halophila ovalis"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN17258442",
+      "collection_date": "31-12-2022",
+      "lat": 16.718056,
+      "lon": 72.45088,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Lates calcarifer",
+        "Johnius dussumieri",
+        "Scyphiphora hydrophyllacea"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN67121905",
+      "collection_date": "26-09-2022",
+      "lat": 19.370133,
+      "lon": 71.911653,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Katsuwonus pelamis",
+        "Caretta caretta",
+        "Physalia physalis"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN53955097",
+      "collection_date": "10-12-2022",
+      "lat": 13.159543,
+      "lon": 68.111082,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Balaenoptera musculus",
+        "Mesopodopsis orientalis",
+        "Stylocheiron longicorne"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN16722837",
+      "collection_date": "05-01-2022",
+      "lat": 15.566633,
+      "lon": 68.441273,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Lutjanus argentimaculatus",
+        "Pampus argenteus",
+        "Trichiurus lepturus"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN28977336",
+      "collection_date": "16-03-2022",
+      "lat": 12.105338,
+      "lon": 68.661801,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Aetobatus ocellatus",
+        "Melichthys niger"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN99878061",
+      "collection_date": "05-12-2022",
+      "lat": 12.84703,
+      "lon": 73.241617,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Epinephelus coioides",
+        "Leptomelanosoma indicum",
+        "Perna viridis"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN36999738",
+      "collection_date": "02-12-2022",
+      "lat": 13.925142,
+      "lon": 72.639928,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Thunnus albacares",
+        "Scarus ghobban",
+        "Platax teira"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN46046628",
+      "collection_date": "01-12-2022",
+      "lat": 13.9865128,
+      "lon": 72.6373,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Thunnus albacares",
+        "Scarus ghobban",
+        "Platax teira"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN36999741",
+      "collection_date": "03-12-2022",
+      "lat": 14.31817,
+      "lon": 73.02347,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Thunnus albacares",
+        "Scarus ghobban",
+        "Platax teira"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN36999740",
+      "collection_date": "29-11-2022",
+      "lat": 12.1007183,
+      "lon": 72.207524,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Acanthaster planci",
+        "Chaetodon lunula",
+        "Halophila ovalis"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN36999739",
+      "collection_date": "28-11-2022",
+      "lat": 12.1126543,
+      "lon": 72.175257,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Acanthaster planci",
+        "Chaetodon lunula",
+        "Halophila ovalis"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN36999737",
+      "collection_date": "01-12-2022",
+      "lat": 13.9865128,
+      "lon": 72.6373,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Thunnus albacares",
+        "Scarus ghobban",
+        "Platax teira"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN46046629",
+      "collection_date": "29-11-2022",
+      "lat": 12.1007183,
+      "lon": 72.207524,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Acanthaster planci",
+        "Chaetodon lunula",
+        "Halophila ovalis"
+      ],
+      "datasetId": "2"
+    },
+    {
+      "biosample": "SAMN46040301",
+      "collection_date": "26-06-2022",
+      "lat": 12.2301901,
+      "lon": 70.217221,
+      "geo_loc_name": "Arabian Sea",
+      "identifiedSpecies": [
+        "Thunnus albacares",
+        "Katsuwonus pelamis",
+        "Noctiluca scintillans"
+      ],
+      "datasetId": "2"
+    }
+  ]
+}

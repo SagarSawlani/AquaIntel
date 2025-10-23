@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "papaparse": "^5.5.3"
+  },
+  "devDependencies": {
+    "@types/papaparse": "^5.3.16"
+  }
+}

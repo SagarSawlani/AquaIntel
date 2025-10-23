@@ -1,0 +1,34 @@
+{
+  "datasets": [
+    {
+      "id": "1",
+      "title": "Oceanographic Data",
+      "dataType": "Oceanographic",
+      "region": "Arabian Sea",
+      "dateRange": "2024",
+      "fileName": "1758792472852_arabian_monthly_2024_surface_indiaEEZ.csv",
+      "filePath": "C:\\SIHprototype\\Backend\\data\\uploads\\1758792472852_arabian_monthly_2024_surface_indiaEEZ.csv",
+      "uploadedAt": "2025-09-25T09:27:52.893Z"
+    },
+    {
+      "id": "2",
+      "title": "eDNA Data",
+      "dataType": "eDNA",
+      "region": "Arabian Sea",
+      "dateRange": "2024",
+      "fileName": "1758792498848_edna_arabian_sea_species.csv",
+      "filePath": "C:\\SIHprototype\\Backend\\data\\uploads\\1758792498848_edna_arabian_sea_species.csv",
+      "uploadedAt": "2025-09-25T09:28:18.855Z"
+    },
+    {
+      "id": "3",
+      "title": "Species Data",
+      "dataType": "Fisheries",
+      "region": "Arabian Sea",
+      "dateRange": "2024",
+      "fileName": "1758792523014_filtered_species_arabian_sea_india_eez.csv",
+      "filePath": "C:\\SIHprototype\\Backend\\data\\uploads\\1758792523014_filtered_species_arabian_sea_india_eez.csv",
+      "uploadedAt": "2025-09-25T09:28:43.019Z"
+    }
+  ]
+}
